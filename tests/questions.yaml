@@ -1,0 +1,25 @@
+# source: fichier attendu dans le top-k (null = hors corpus)
+- question: "Quelle procédure suivre pour un achat de 3000 MAD ?"
+  source: Manuel_procédures_Programme_Fonds_mondial.pdf
+- question: "Que faire en cas de harcèlement au travail ?"
+  source: violance_harcelement_travail.pdf
+- question: "que faire en cas d'harcelement au taf ?"          # avec fautes
+  source: violance_harcelement_travail.pdf
+- question: "Comment faire une demande de congé ?"
+  source: demande_de_congé.pdf
+- question: "comment je fais une demande de vacance"           # avec fautes
+  source: demande_de_congé.pdf
+- question: "Quelle est la politique d'utilisation des réseaux sociaux ?"
+  source: Politique_réseaux_sociaux.pdf
+- question: "Comment protéger la sécurité de l'information dans l'entreprise ?"
+  source: politique_securite_information.pdf
+- question: "Quelles sont les règles de santé et sécurité au travail ?"
+  source: santé_secutité_travail.pdf
+- question: "Comment gérer le recrutement d'un salarié étranger ?"
+  source: procedure_recrutement_etranger.pdf
+- question: "Comment prévenir la discrimination en entreprise ?"
+  source: guide_cas_des_discrimination_en_entreprise.pdf
+- question: "Comment sont protégées les données personnelles ?"
+  source: Politique-de-protection-de-donnees_groupe.pdf
+- question: "Quelle est la capitale du Niger ?"                # hors corpus
+  source: null

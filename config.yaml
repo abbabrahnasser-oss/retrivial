@@ -1,0 +1,23 @@
+chunking:
+  chunk_size: 800
+  chunk_overlap: 150
+
+retrieval:
+  top_k: 5
+
+llm:
+  provider: groq       # gemini | groq | mistral
+  temperature: 0.1        # bas = réponses factuelles
+  providers:
+    gemini:
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+      model: gemini-2.5-flash
+      api_key_env: GEMINI_API_KEY
+    groq:
+      base_url: https://api.groq.com/openai/v1
+      model: openai/gpt-oss-120b
+      api_key_env: GROQ_API_KEY
+    mistral:
+      base_url: https://api.mistral.ai/v1
+      model: mistral-small-latest
+      api_key_env: MISTRAL_API_KEY
