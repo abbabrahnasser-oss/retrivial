@@ -1,0 +1,444 @@
+/* Bibliothèque — mesures relevées sur la maquette (1440×1008). */
+
+.page--library {
+  padding-top: 40px;
+}
+
+.page--library .page-head {
+  align-items: center;
+  margin-bottom: 57px;
+}
+
+.page--library .page-head h1 {
+  margin: 0;
+}
+
+.lib-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Cartes collections                                                  */
+/* ------------------------------------------------------------------ */
+
+.coll-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.coll-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  padding: 16px 20px 14px;
+  min-height: 104px;
+  display: flex;
+  flex-direction: column;
+}
+
+.coll-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.coll-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.coll-tile--blue {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.coll-tile--green {
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.coll-tile--amber {
+  background: var(--amber-soft);
+  color: #e8963a;
+}
+
+.coll-nom {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.coll-count {
+  margin-top: 3px;
+  font-size: 13.5px;
+  color: var(--text-3);
+}
+
+.coll-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.coll-foot svg {
+  color: var(--text-3);
+}
+
+/* ------------------------------------------------------------------ */
+/* Onglets                                                             */
+/* ------------------------------------------------------------------ */
+
+.lib-tabs {
+  margin-top: 33px;
+  display: flex;
+  align-items: flex-end;
+  gap: 36px;
+  border-bottom: 1px solid var(--border);
+}
+
+.lib-tab {
+  position: relative;
+  border: none;
+  background: none;
+  padding: 0 0 11px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.lib-tab:hover {
+  color: var(--text);
+}
+
+.lib-tab.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.lib-tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--primary);
+  border-radius: 2px 2px 0 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* Filtres                                                             */
+/* ------------------------------------------------------------------ */
+
+.lib-filters {
+  margin-top: 21px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lib-search {
+  position: relative;
+  width: 350px;
+  flex-shrink: 1;
+}
+
+.lib-search svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-3);
+  pointer-events: none;
+}
+
+.lib-search .field {
+  padding-left: 36px;
+}
+
+.lib-select {
+  width: auto;
+  flex-shrink: 0;
+  color: var(--text-2);
+  font-weight: 500;
+}
+
+.lib-select--src {
+  width: 124px;
+}
+
+.lib-select--statut {
+  width: 124px;
+}
+
+.lib-filters-btn {
+  flex-shrink: 0;
+}
+
+.lib-sort {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-3);
+}
+
+.lib-sort select {
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  cursor: pointer;
+  outline: none;
+  padding-right: 2px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Table                                                               */
+/* ------------------------------------------------------------------ */
+
+.lib-table {
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.lib-row {
+  display: grid;
+  grid-template-columns: 52px 350px 203px 141px 127px minmax(0, 1fr) 54px;
+  align-items: center;
+  gap: 0;
+  min-height: 53px;
+  padding: 0 0 0 23px;
+  border-top: 1px solid var(--border-soft);
+}
+
+.lib-row:first-child {
+  border-top: none;
+}
+
+.lib-row--head {
+  min-height: 57px;
+  background: #f9fafc;
+  border-top: none;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.lib-check {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.lib-doc {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding-right: 16px;
+}
+
+.lib-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lib-tile--pdf {
+  background: #fdecec;
+  color: #d26464;
+}
+
+.lib-tile--notion {
+  background: #f0f3f7;
+  color: var(--text-2);
+}
+
+.lib-doc-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.lib-doc-nom {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lib-doc-meta {
+  font-size: 12.5px;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lib-coll,
+.lib-src,
+.lib-date {
+  font-size: 13px;
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 12px;
+}
+
+.lib-date {
+  color: var(--text-3);
+  font-size: 12.5px;
+}
+
+.lib-more {
+  color: var(--text-3);
+}
+
+.lib-vide {
+  padding: 44px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-3);
+}
+
+.lib-vide p {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.lib-vide span {
+  font-size: 13px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Pagination                                                          */
+/* ------------------------------------------------------------------ */
+
+.lib-pagination {
+  margin-top: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.lib-count {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.lib-pages {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lib-page {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.lib-page:hover:not(:disabled):not(.lib-page--active) {
+  background: #f9fafc;
+}
+
+.lib-page:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.lib-page--active {
+  background: #eef2fd;
+  border-color: #dbe4fb;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                          */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 1240px) {
+  .lib-row {
+    grid-template-columns: 52px minmax(220px, 2fr) minmax(140px, 1fr) 120px 127px minmax(110px, 1fr) 54px;
+  }
+  .lib-table {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 1020px) {
+  .coll-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .page--library .page-head {
+    margin-bottom: 28px;
+  }
+  .lib-filters {
+    flex-wrap: wrap;
+  }
+  .lib-search {
+    width: 100%;
+  }
+  .lib-sort {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .lib-row {
+    grid-template-columns: 44px minmax(180px, 1fr) 120px 110px;
+    min-width: 640px;
+  }
+  .lib-row > span:nth-child(3),
+  .lib-row > span:nth-child(4),
+  .lib-row > span:nth-child(7) {
+    display: none;
+  }
+  .lib-tabs {
+    gap: 22px;
+    overflow-x: auto;
+  }
+}
