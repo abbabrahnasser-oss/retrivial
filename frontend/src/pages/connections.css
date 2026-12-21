@@ -1,0 +1,438 @@
+/* Connexions — mesures relevées sur la maquette (1440×1000). */
+
+.page--connections {
+  padding-top: 32px;
+}
+
+.page--connections .page-head {
+  margin-bottom: 58px;
+  align-items: center;
+}
+
+.page--connections .page-head h1 {
+  margin: 0;
+}
+
+.link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Bannière de santé                                                   */
+/* ------------------------------------------------------------------ */
+
+.conn-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 58px;
+  padding: 11px 24px;
+  border-radius: var(--radius-card);
+}
+
+.conn-banner--ok {
+  background: #edf5f2;
+}
+
+.conn-banner--erreur {
+  background: #fdf1ec;
+}
+
+.conn-banner--info {
+  background: var(--primary-soft);
+}
+
+.conn-banner-icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.conn-banner--ok .conn-banner-icone {
+  background: #dcefe7;
+  color: var(--green);
+}
+
+.conn-banner--erreur .conn-banner-icone {
+  background: #f8e2d8;
+  color: #c96a4a;
+}
+
+.conn-banner--info .conn-banner-icone {
+  background: #dce5fd;
+  color: var(--primary);
+}
+
+.conn-banner-texte {
+  flex: 1;
+  min-width: 0;
+}
+
+.conn-banner-titre {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.conn-banner-detail {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--text-2);
+}
+
+.conn-banner-droite {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.conn-banner--erreur .conn-banner-droite {
+  color: #b0563a;
+}
+
+.spin {
+  animation: rotation 1.1s linear infinite;
+}
+
+@keyframes rotation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Section sources connectées                                          */
+/* ------------------------------------------------------------------ */
+
+.conn-section-head {
+  margin-top: 32px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.conn-section-head h2 {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.conn-section-count {
+  font-size: 13px;
+  color: var(--text-3);
+}
+
+.conn-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 26px;
+}
+
+.conn-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  padding: 16px 20px 14px;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+}
+
+.conn-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.conn-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.conn-tile--blue {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.conn-tile--green {
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.conn-tile--amber {
+  background: var(--amber-soft);
+  color: #e8963a;
+}
+
+.conn-tile--purple {
+  background: #f1edfd;
+  color: #7a5ce0;
+}
+
+.conn-card-titre {
+  flex: 1;
+  min-width: 0;
+}
+
+.conn-nom {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.conn-sous {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--text-3);
+}
+
+.conn-badge {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.conn-divider {
+  border: none;
+  border-top: 1px solid var(--border-soft);
+  margin: 18px -20px 0;
+}
+
+.conn-count {
+  margin-top: 15px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.conn-bottom {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.conn-lignes {
+  min-width: 0;
+}
+
+.conn-ligne {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.conn-ligne--cadence {
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.conn-manage {
+  height: 30px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.conn-manage:hover:not(:disabled) {
+  background: #f9fafc;
+}
+
+.conn-manage:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* ------------------------------------------------------------------ */
+/* Activité de synchronisation                                         */
+/* ------------------------------------------------------------------ */
+
+.conn-sync-card {
+  margin-top: 41px;
+}
+
+.conn-sync-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px 12px;
+}
+
+.conn-sync-head-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.conn-sync-head h3 {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.conn-sync-head .link-btn {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--primary);
+  border: none;
+  background: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.conn-sync-head .link-btn:hover {
+  text-decoration: underline;
+}
+
+.conn-sync-rows {
+  border-top: 1px solid var(--border-soft);
+  padding-bottom: 20px;
+}
+
+.conn-sync-row {
+  display: grid;
+  grid-template-columns: 266px minmax(0, 1fr) 248px 148px;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 24px;
+  font-size: 13px;
+  color: var(--text-2);
+}
+
+.conn-sync-cell1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.conn-sync-check {
+  color: var(--green);
+  flex-shrink: 0;
+}
+
+.conn-sync-check--live {
+  color: var(--primary);
+}
+
+.conn-sync-nom {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.conn-sync-details {
+  font-size: 13px;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 12px;
+}
+
+.conn-sync-statut {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.conn-sync-statut--termine {
+  color: var(--green-text);
+}
+
+.conn-sync-statut--encours {
+  color: var(--primary);
+}
+
+.conn-sync-date {
+  font-size: 12.5px;
+  color: var(--text-3);
+  white-space: nowrap;
+}
+
+.conn-footnote {
+  margin-top: 31px;
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                          */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 1180px) {
+  .conn-sync-row {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 120px 140px;
+  }
+}
+
+@media (max-width: 1020px) {
+  .conn-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  .page--connections .page-head {
+    margin-bottom: 32px;
+  }
+  .conn-banner {
+    flex-wrap: wrap;
+  }
+  .conn-banner-droite {
+    width: 100%;
+    padding-left: 48px;
+    white-space: normal;
+  }
+  .conn-sync-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 2px;
+    padding: 10px 20px;
+    min-height: 0;
+  }
+  .conn-sync-details {
+    grid-column: 1 / -1;
+    padding: 0;
+  }
+  .conn-sync-date {
+    display: none;
+  }
+  .conn-sync-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .conn-bottom {
+    flex-wrap: wrap;
+  }
+}

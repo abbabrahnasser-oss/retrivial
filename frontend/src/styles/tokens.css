@@ -1,0 +1,46 @@
+/* Jetons d'interface relevés au pixel sur les maquettes NEXORA. */
+
+:root {
+  /* Surfaces & texte */
+  --page: #f6f8fb;
+  --surface: #ffffff;
+  --border: #e5eaf1;
+  --border-soft: #eef1f7;
+  --text: #17243a;
+  --text-2: #66778b;
+  --text-3: #939fae;
+
+  /* Primaire */
+  --primary: #4269e8;
+  --primary-soft: #edf1fe;
+  --primary-soft-2: #eaf0fe;
+
+  /* États */
+  --green: #3ea27f;
+  --green-soft: #eaf5f0;
+  --green-text: #2f8b6c;
+  --amber: #b4720e;
+  --amber-soft: #fbf3e4;
+  --red: #c9524f;
+
+  /* Sign-in (panneau sombre) */
+  --dark-panel: #17243a;
+  --dark-card: #21324d;
+  --dark-box: #2b3d58;
+  --dark-pill: #294477;
+  --dark-accent: #8fb0ff;
+  --dark-border: #6c88c7;
+  --dark-muted: #7f92b4;
+  --dark-sub: #a9b6c8;
+
+  /* Géométrie */
+  --radius-card: 12px;
+  --radius-input: 10px;
+  --radius-btn: 10px;
+  --shadow-card: 0 1px 2px rgba(23, 36, 58, 0.05);
+
+  /* Shell */
+  --sidebar-w: 231px;
+  --topbar-h: 71px;
+  --page-pad: 40px;
+}
